@@ -1,0 +1,53 @@
+#pragma once
+
+#include "source2sdk/source2gen/source2gen.hpp"
+#include <cstddef>
+#include <cstdint>
+#include "source2sdk/client/CDOTA_Buff.hpp"
+namespace source2sdk
+{
+    namespace client
+    {
+        struct C_BaseEntity;
+    };
+};
+
+// /////////////////////////////////////////////////////////////
+// Module: client
+// Created using source2gen - github.com/neverlosecc/source2gen
+// /////////////////////////////////////////////////////////////
+
+namespace source2sdk
+{
+    namespace client
+    {
+        // Registered alignment: unknown
+        // Alignment: unknown
+        // Standard-layout class: false
+        // Size: 0x1a38
+        // Has VTable
+        #pragma pack(push, 1)
+        class CDOTA_Modifier_Elder_Titan_EarthSplitter_Caster : public source2sdk::client::CDOTA_Buff
+        {
+        public:
+            // m_hHitUnits has a template type with potentially unknown template parameters. You can try uncommenting the field below.
+            // CUtlVector<CHandle<source2sdk::client::C_BaseEntity>> m_hHitUnits;
+            char m_hHitUnits[0x18]; // 0x19d8            
+            float vision_width; // 0x19f0            
+            float vision_interval; // 0x19f4            
+            float vision_duration; // 0x19f8            
+            std::int32_t vision_step; // 0x19fc            
+            std::int32_t total_steps; // 0x1a00            
+            std::int32_t m_nCompletedSteps; // 0x1a04            
+            Vector m_vStart; // 0x1a08            
+            Vector m_vEnd; // 0x1a14            
+            Vector m_vNextVisionLocation; // 0x1a20            
+            Vector m_vCastDirection; // 0x1a2c            
+        };
+        #pragma pack(pop)
+        
+        // Cannot assert offsets of fields in CDOTA_Modifier_Elder_Titan_EarthSplitter_Caster because it is not a standard-layout class
+        
+        static_assert(sizeof(source2sdk::client::CDOTA_Modifier_Elder_Titan_EarthSplitter_Caster) == 0x1a38);
+    };
+};

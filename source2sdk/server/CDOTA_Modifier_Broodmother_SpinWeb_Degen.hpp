@@ -1,0 +1,36 @@
+#pragma once
+
+#include "source2sdk/source2gen/source2gen.hpp"
+#include <cstddef>
+#include <cstdint>
+#include "source2sdk/client/CDOTA_Buff.hpp"
+
+// /////////////////////////////////////////////////////////////
+// Module: server
+// Created using source2gen - github.com/neverlosecc/source2gen
+// /////////////////////////////////////////////////////////////
+
+namespace source2sdk
+{
+    namespace server
+    {
+        // Registered alignment: unknown
+        // Alignment: unknown
+        // Standard-layout class: false
+        // Size: 0x19e0
+        // Has VTable
+        #pragma pack(push, 1)
+        class CDOTA_Modifier_Broodmother_SpinWeb_Degen : public source2sdk::client::CDOTA_Buff
+        {
+        public:
+            std::int32_t degen; // 0x19d8            
+            bool m_bActive; // 0x19dc            
+            uint8_t _pad19dd[0x3];
+        };
+        #pragma pack(pop)
+        
+        // Cannot assert offsets of fields in CDOTA_Modifier_Broodmother_SpinWeb_Degen because it is not a standard-layout class
+        
+        static_assert(sizeof(source2sdk::server::CDOTA_Modifier_Broodmother_SpinWeb_Degen) == 0x19e0);
+    };
+};

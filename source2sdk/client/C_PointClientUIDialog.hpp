@@ -1,0 +1,46 @@
+#pragma once
+
+#include "source2sdk/source2gen/source2gen.hpp"
+#include <cstddef>
+#include <cstdint>
+#include "source2sdk/client/C_BaseClientUIEntity.hpp"
+namespace source2sdk
+{
+    namespace client
+    {
+        struct C_BaseEntity;
+    };
+};
+
+// /////////////////////////////////////////////////////////////
+// Module: client
+// Created using source2gen - github.com/neverlosecc/source2gen
+// /////////////////////////////////////////////////////////////
+
+namespace source2sdk
+{
+    namespace client
+    {
+        // Registered alignment: 0x8
+        // Alignment: 0x8
+        // Standard-layout class: false
+        // Size: 0xab8
+        // Has VTable
+        // Construct allowed
+        #pragma pack(push, 1)
+        class C_PointClientUIDialog : public source2sdk::client::C_BaseClientUIEntity
+        {
+        public:
+            // m_hActivator has a template type with potentially unknown template parameters. You can try uncommenting the field below.
+            // CHandle<source2sdk::client::C_BaseEntity> m_hActivator;
+            char m_hActivator[0x4]; // 0xab0            
+            bool m_bStartEnabled; // 0xab4            
+            uint8_t _pad0ab5[0x3];
+        };
+        #pragma pack(pop)
+        
+        // Cannot assert offsets of fields in C_PointClientUIDialog because it is not a standard-layout class
+        
+        static_assert(sizeof(source2sdk::client::C_PointClientUIDialog) == 0xab8);
+    };
+};
